@@ -1,35 +1,54 @@
-# 📌 Repository Description
+# API Response Comparator
 
-API Response Comparator is a lightweight tool designed to compare and analyse API responses across different environments or versions. It helps developers quickly identify discrepancies in JSON structures, values, and formats, making debugging and regression testing more efficient.
+API Response Comparator compares JSON responses from Dev, QA, and Prod without a
+one-off script. Provide any two or all three responses, then inspect value and
+API contract changes in a table or color-coded JSON tree.
 
-# 🔑 Key Features
+```text
+Paste, upload, fetch, or import cURL
+  -> Parse JSON -> Flatten paths -> Compare with first populated environment
+  -> Filter, inspect, copy, or export differences
+```
 
-Response comparison: Detect differences between API outputs in staging vs. production, or across versions.
+## What it detects
 
-JSON structure validation: Ensure consistency in keys, nested objects, and data types.
+| Result | Meaning |
+| --- | --- |
+| `ADDED` | A path is missing from the baseline and present downstream. |
+| `REMOVED` | A path is present in the baseline and missing downstream. |
+| `CHANGED` | Both values have the same JSON type but different content. |
+| `TYPE_CHANGE` | Both values exist but have different JSON types. |
 
-Highlight mismatches: Pinpoint exact fields where values diverge.
+Added, removed, and type-changed fields also trigger an API contract warning.
 
-Lightweight setup: Built with TypeScript, JavaScript, and CSS for easy integration.
+## Choose where to start
 
-Open-source flexibility: Licensed under MIT, allowing customisation for your workflow.
+- **Use the application:** [[Getting Started]], then [[User Guide]].
+- **Understand a result:** [[Comparison Model]].
+- **Run an extension:** [[Browser Extensions]].
+- **Review network behavior:** [[Security and Privacy]].
+- **Work on the project:** [[Architecture]] and [[Development Guide]].
+- **Resolve a problem:** [[Troubleshooting]].
 
-# 🛠️ Tech Stack
+## Highlights
 
-TypeScript (78%) – Core logic and comparison engine
+- Paste JSON, upload files, fetch HTTPS endpoints, or import cURL.
+- Ignore volatile fields manually or generate scored suggestions.
+- Filter by type and search paths without changing the exported result.
+- Copy JSON or download JSON and styled Excel reports.
+- Use table or collapsible tree views in light or dark mode.
+- Reset inputs, results, filters, uploads, and in-flight requests at once.
 
-JavaScript (12%) – Utility functions and helpers
+## Browser extensions
 
-CSS (10%) – Simple UI styling for readability
+Available for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/api-response-comparator/),
+[Chrome](https://chromewebstore.google.com/detail/api-response-comparator/fklnkeifmldmabcnncchkfnkgdbmjgen),
+and [Edge](https://microsoftedge.microsoft.com/addons/detail/api-response-comparator/lagllcliimlaodacbjgliehjnfmffhjb).
+Safari source is included for packaging on macOS.
 
-# 🚀 Use Cases
+## Project links
 
-Regression testing: Validate API changes before deployment.
-
-Environment consistency: Compare staging vs. production responses.
-
-Data validation: Ensure API outputs meet expected formats.
-
-# 📄 License
-
-This project is released under the MIT License, making it free to use, modify, and distribute.
+- [Source](https://github.com/arnabnandy7/api-response-comparator)
+- [Issues](https://github.com/arnabnandy7/api-response-comparator/issues)
+- [Contributing](https://github.com/arnabnandy7/api-response-comparator/blob/main/CONTRIBUTING.md)
+- [MIT license](https://github.com/arnabnandy7/api-response-comparator/blob/main/LICENSE)

@@ -1,1 +1,1 @@
-© 2026 API Response Comparator
+API Response Comparator · [Source](https://github.com/arnabnandy7/api-response-comparator) · [Issues](https://github.com/arnabnandy7/api-response-comparator/issues) · [MIT License](https://github.com/arnabnandy7/api-response-comparator/blob/main/LICENSE)
